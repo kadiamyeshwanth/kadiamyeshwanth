@@ -1,28 +1,160 @@
-# 💫 About Me:
-I’m a Computer Science undergraduate at IIIT Sri City who loves building web applications and learning new technologies. I’ve worked on full-stack projects involving React, Node.js, MongoDB, and Express, and I enjoy creating applications that are both functional and user-friendly. I’m always curious, motivated, and eager to grow as a developer. <br>
+<div align="center">
 
-My portfolio :https://kadiamyeshwanth.github.io/yeshwanth-kadiam-portfolio/
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Yeshwanth%20Kadiam&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Dev%20%E2%80%A2%20Python%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Drone%20Swarms&descAlignY=58&descSize=16" width="100%"/>
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/spiderpool2.bsky.social) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/narrator.k.l) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/yeshwaanthh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/yeshwanth-kadiam-b5909128a) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/spiderpool_cupid) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kadiamyeshwanth@gmail.com) 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=CS+%40+IIIT+Sri+City+%E2%80%A2+Class+of+2027;Ex-SWE+Intern+%40+Aviso+AI;I+ship+apps+that+people+actually+use+%F0%9F%9A%80;Teaching+drones+to+work+as+a+team+%F0%9F%9B%B8" alt="Typing SVG" /></a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kadiamyeshwanth&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kadiamyeshwanth&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kadiamyeshwanth&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+  <a href="https://kadiamyeshwanth.github.io/yeshwanth-kadiam-portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/yeshwanth-kadiam-b5909128a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:kadiamyeshwanth@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://instagram.com/yeshwaanthh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=kadiamyeshwanth&theme=prussian&no-frame=false&no-bg=false&margin-w=4)
+<img src="https://komarev.com/ghpvc/?username=kadiamyeshwanth&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=kadiamyeshwanth&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=kadiamyeshwanth&icon=1&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👋 Hey, I'm Yeshwanth
+
+I'm a Computer Science undergrad at **IIIT Sri City** who likes building things end to end: the backend, the frontend, the tests, and the CI pipeline that keeps it all from breaking.
+
+```python
+class Yeshwanth:
+    role       = "CS Undergrad @ IIIT Sri City (2023 – 2027)"
+    experience = ["SWE Intern @ Aviso AI: Python microservices, MongoDB, testing"]
+    building   = ["Clario", "Build & Beyond", "UAV Swarm SAR", "AURA"]
+    learning   = ["Multi-agent RL", "System Design", "Test automation"]
+    off_screen = ["Video editing 🎬", "Gaming 🎮", "3D in Blender 🧊"]
+    open_to    = "SDE internships & full-time roles"
+```
+
+- 🔭 Right now I'm working on **energy-efficient drone path planning with reinforcement learning** for my B.Tech project.
+- 💼 Previously **Software Engineering Intern at Aviso AI**, working on Python microservices, MongoDB aggregation pipelines, unit tests and production debugging with Splunk.
+- 🎬 I'm the **Editing Domain Lead** at the Mis-en-scène Club, so yes, I can also make your demo video look good.
+- ⚡ Fun fact: I'll rewrite a slow endpoint just to watch the p95 latency drop.
+
+---
+
+## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💸 [Clario](https://github.com/kadiamyeshwanth/Clario)
+A personal finance app for **web, Android and iOS** that turns your bank and UPI SMS into transactions automatically.
+
+- SMS auto-import for **20+ bank and UPI senders**
+- **22 currencies**, offline-first sync, split expenses
+- Rule-based finance assistant, with no paid AI APIs
+- **55 automated tests** running in GitHub Actions
+
+`React` `React Native` `Node.js` `MongoDB` `Kotlin`
+
+[🌐 Live demo](https://personal-finance-tracker-jet-delta.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🏗️ [Build & Beyond](https://github.com/kadiamyeshwanth/FDFED-React-App)
+A construction marketplace that connects customers, companies and workers through bidding and milestone tracking.
+
+- **4 role-based dashboards** and **175 REST endpoints**
+- Redis caching with a **96.7% hit rate**
+- Pagination that cut latency **78%** and payload size **98.6%**
+- Razorpay, Socket.io chat, Docker, CI/CD
+
+`MERN` `Redux` `Redis` `Socket.io` `Docker`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛸 [UAV Swarm SAR](https://github.com/kadiamyeshwanth/uav-swarm-simulation)
+A drone swarm that searches for survivors by **listening and looking**.
+
+- Audio pipeline (GHDSS, MUSIC, VAD) combined with **YOLOv3/v8**
+- **GNN-PPO** multi-agent RL for energy-aware path planning
+- Same code runs in **AirSim** and on real **Pixhawk** drones
+- Pytest tests, Flask dashboard, Docker and Kubernetes
+
+`Python` `PyTorch` `YOLOv8` `AirSim` `RL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [AURA](https://github.com/kadiamyeshwanth/AURA-Autonomous-User-Response-Assistant-)
+A Windows desktop assistant with a **live 3D robot inspired by TARS** from *Interstellar*.
+
+- Wake word, Whisper speech recognition and a local neural voice
+- Groq LLM with a **local Ollama fallback**
+- Guarded desktop, file, browser and Git actions
+- Adjustable humor and sarcasm dials, just like TARS
+
+`Python` `PySide6` `OpenGL` `Whisper` `Ollama`
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,cpp,c,js,html,css,kotlin&theme=dark" />
+
+**Frontend & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite,nodejs,express,flask,fastapi&theme=dark" />
+
+**Databases & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,redis,docker,kubernetes,githubactions,linux,git&theme=dark" />
+
+**AI/ML & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,opencv,postman,vercel,figma,blender,vscode&theme=dark" />
+
+</div>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kadiamyeshwanth&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kadiamyeshwanth&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img src="https://streak-stats.demolab.com?user=kadiamyeshwanth&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kadiamyeshwanth&theme=tokyo-night&hide_border=true&area=true" width="95%" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kadiamyeshwanth/kadiamyeshwanth/output/github-snake-dark.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/kadiamyeshwanth/kadiamyeshwanth/output/github-snake.svg" />
+</picture>
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Let's build something
+
+Got an internship, a hackathon team or a wild project idea? **[Drop me a mail](mailto:kadiamyeshwanth@gmail.com)**.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+
+</div>
